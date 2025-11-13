@@ -1,0 +1,11 @@
+﻿mysql.exe : mysql: [Warning] Using a password on the command line interface can be 
+insecure.
+At C:\Users\Aarash\OneDrive\Desktop\MY github 
+projects\StudentRecordSystem\run_and_test.ps1:70 char:10
++   $out = & $mysqlCmd --user=$dbUser --password=$plain --host=$dbHost  ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (mysql: [Warning...an be insecure.:String) [] 
+   , RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ERROR 1045 (28000): Access denied for user 'root'@'localhost' (using password: NO)
